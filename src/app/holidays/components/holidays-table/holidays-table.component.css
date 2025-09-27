@@ -1,0 +1,30 @@
+.container {
+  padding: 16px;
+}
+
+.cell-with-image {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cat-name {
+  font-weight: 500;
+}
+
+.spinner {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+table {
+  width: 100%;
+  overflow: auto;
+  margin-top: 12px;
+}
+
+.error {
+  color: #c62828;
+  font-weight: 600;
+}
